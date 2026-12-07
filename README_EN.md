@@ -31,6 +31,12 @@ systemctl --user daemon-reload
 systemctl --user enable --now agentdeck-tmux.service agentdeck-gateway.service agentdeck-feishu-bridge.service
 ```
 
+## Consulting & Custom Deployment
+
+Need a private AI coding/ops workflow (Feishu/Lark/Slack/Telegram bridges), low-cost Cloudflare Workers/R2 edge infrastructure, or full-stack IoT/device telemetry architecture for your team?
+
+Reach out via email: **dev@maxkd.com**
+
 ## License
 
 MIT
