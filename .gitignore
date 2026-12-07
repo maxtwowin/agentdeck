@@ -1,0 +1,7 @@
+*.env
+!*.example.env
+.agentdeck/
+__pycache__/
+*.pyc
+agentdeck-gateway
+.DS_Store

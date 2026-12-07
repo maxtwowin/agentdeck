@@ -1,0 +1,14 @@
+[Unit]
+Description=AgentDeck Native Go WebSocket + PTY Gateway
+After=network-online.target agentdeck-tmux.service
+Wants=agentdeck-tmux.service
+
+[Service]
+Type=simple
+Environment="AGENTDECK_TOKEN=change-me-to-a-strong-random-token"
+ExecStart=%h/.local/bin/agentdeck-gateway -listen 127.0.0.1:8080 -tmux-socket agentdeck
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target
